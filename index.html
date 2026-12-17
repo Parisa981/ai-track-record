@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Track Record 2026</title>
+<meta name="description" content="Turn a year of AI work into a card about how you really used it, plus 3 ideas for next year.">
+<meta property="og:url" content="https://parisa981.github.io/ai-track-record/"><meta property="og:title" content="What's your AI track record?"><meta property="og:description" content="Turn a year of AI work into a card about how you really used it, plus 3 ideas for next year.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+/* Ink and signature red. Hero: headline beside an album sleeve whose tracklist lists what you get; the record slides out of the sleeve. Then three steps, Parisa's own card, help. */
+:root{--paper:#F6F5F2;--ink:#141417;--mute:#5E6168;--red:#D92B2B;--red-deep:#A51F1F;--blush:#FBE3E1;--white:#fff;--line:rgba(20,20,23,.14);
+--serif:"Instrument Serif",Georgia,serif;--title:"Inter Tight","Segoe UI",Arial,sans-serif;--text:Inter,"Segoe UI",Arial,sans-serif;--mono:"JetBrains Mono",Consolas,monospace;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--text);-webkit-text-size-adjust:100%;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.narrow{max-width:680px;margin:0 auto}
+.lab{font:600 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding:20px 0 12px}
+.brand{font:700 17px/1 var(--title);letter-spacing:-.01em}.brand span{color:var(--red)}
+.top .lab{color:var(--mute)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px 0 64px}
+.hero .lab{color:var(--red)}
+h1{font:400 clamp(48px,7.4vw,84px)/.95 var(--serif);letter-spacing:-.02em;margin:14px 0 18px}
+h1 em{color:var(--red)}
+.sub{font-size:18px;color:var(--mute);max-width:34ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font:500 13px var(--text);background:var(--white);box-shadow:inset 0 0 0 1px var(--line);border-radius:99px;padding:6px 12px}
+.album{position:relative;width:min(100%,400px);aspect-ratio:1;justify-self:start}
+.vinyl{position:absolute;top:4%;left:30%;width:92%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#18181c 0 3px,#26262c 3px 6px);box-shadow:0 18px 40px rgba(20,20,23,.28);animation:slide 1.1s cubic-bezier(.2,.8,.2,1) both}
+.vinyl::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 210deg,transparent 0 18%,rgba(255,255,255,.14) 24%,transparent 31%,transparent 68%,rgba(255,255,255,.08) 74%,transparent 80%)}
+.vinyl::after{content:"";position:absolute;inset:0;margin:auto;width:34%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--ink) 0 5%,var(--paper) 5.5% 100%)}
+@keyframes slide{from{transform:translateX(-22%)}to{transform:none}}
+.sleeve{position:absolute;inset:0;background:var(--red);color:#fff;border-radius:6px;padding:9% 9% 8%;display:flex;flex-direction:column;box-shadow:0 22px 48px rgba(165,31,31,.32);overflow:hidden}
+.sleeve::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14),transparent 40%);pointer-events:none}
+.sleeve .lab{color:#fff;opacity:.85}
+.sleeve .ttl{font:400 clamp(34px,5vw,52px)/.9 var(--serif);margin-top:10px}
+.sleeve .ttl em{color:#fff}
+.tracks{list-style:none;margin-top:auto;display:grid;gap:4px;font:500 12.5px/1.25 var(--mono)}
+.tracks li{display:flex;gap:10px;border-top:1px solid rgba(255,255,255,.28);padding-top:4px}
+.tracks i{font-style:normal;opacity:.7}
+.tracks li.bonus{border-top:2px solid #fff;font-weight:600}.tracks li.bonus i{opacity:1}
+@media (prefers-reduced-motion:reduce){.vinyl{animation:none}}
+/* steps */
+.sec{display:flex;align-items:center;gap:12px;color:var(--mute);margin:0 0 16px}.sec::after{content:"";flex:1;height:1px;background:var(--line)}
+ol.steps{list-style:none;display:grid;gap:14px}
+.step{background:var(--white);box-shadow:inset 0 0 0 1px var(--line);border-radius:14px;padding:22px}
+.step .hd{display:flex;align-items:center;gap:12px}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:600 13px var(--mono)}
+.step h2{font:400 28px/1.1 var(--serif)}
+.step p{margin-top:10px;color:var(--mute)}
+.step p b,.step p a{color:var(--ink);font-weight:600}
+.step p a{text-decoration-color:var(--red);text-underline-offset:3px}
+.prompt{margin-top:14px;display:grid;gap:10px}
+textarea{display:block;width:100%;height:92px;border:0;border-radius:10px;background:#F1F0EC;box-shadow:inset 0 0 0 1px var(--line);color:var(--mute);font:12.5px/1.5 var(--mono);padding:10px 12px;resize:none;overflow:hidden}
+.copy{display:block;width:100%;font:600 16px var(--text);background:var(--red);color:#fff;border:0;border-radius:10px;padding:14px;cursor:pointer}
+.copy:hover{background:var(--red-deep)}.copy:focus-visible{outline:3px solid var(--blush);outline-offset:2px}
+.copy.done{background:var(--ink)}
+.step p.after{margin-top:14px}
+.tag{display:inline-block;font:600 13px var(--mono);background:var(--blush);color:var(--ink);border-radius:6px;padding:2px 8px}
+/* example */
+.band{background:var(--ink);color:var(--paper);margin-top:64px;padding:52px 0 60px;position:relative}
+.band::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--red)}
+.band .sec{color:#B9BBC2;margin-bottom:10px}.band .sec::after{background:rgba(246,245,242,.18)}
+.band .cap{color:#B9BBC2;font-size:15px;margin-bottom:22px}
+.band .frame{border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);background:var(--paper)}
+.band iframe{display:block;width:100%;border:0;aspect-ratio:1080/1700}
+.peek{display:inline-block;margin-top:22px;font:600 14px var(--text);color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+/* help */
+h3{font:400 28px var(--serif);margin:52px 0 14px}
+details{background:var(--white);box-shadow:inset 0 0 0 1px var(--line);border-radius:10px;padding:14px 16px;margin-bottom:8px}
+summary{cursor:pointer;font:600 15px var(--title)}
+details p{margin-top:8px;color:var(--mute);font-size:15px}
+details p a{color:var(--ink);font-weight:600;text-decoration-color:var(--red);text-underline-offset:3px}
+footer{border-top:1px solid var(--ink);margin-top:48px;padding:14px 0 44px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14px}
+footer a{color:var(--ink);font-weight:600;text-decoration-color:var(--red);text-underline-offset:3px}
+@media (max-width:760px){
+ .hero{grid-template-columns:1fr;gap:36px;padding:36px 0 48px}
+ .album{width:78%;max-width:340px}
+ .tracks{font-size:11.5px}
+ .step{padding:18px}
+}
+</style></head><body>
+<div class="wrap">
+<header class="top"><div class="brand">AI Track Record <span>2026</span></div><span class="lab">Make yours</span></header>
+
+<section class="hero">
+  <div>
+    <div class="lab">Your year with AI, on the record</div>
+    <h1>What's your <em>AI track record?</em></h1>
+    <p class="sub">Turn a year of AI work into a card about how you really used it, plus 3 ideas for next year.</p>
+    <div class="chips"><span>Memory on</span><span>Any model</span><span>10 to 15 minutes</span></div>
+    <a class="peek" href="#example">See an example card</a>
+  </div>
+  <div class="album" aria-label="Album sleeve listing what your card includes">
+    <div class="vinyl" aria-hidden="true"></div>
+    <div class="sleeve">
+      <div class="lab">AI Track Record · 2026</div>
+      <div class="ttl">Your year,<br><em>on the record</em></div>
+      <ol class="tracks">
+        <li><i>01</i>Your AI persona</li>
+        <li><i>02</i>AI was my...</li>
+        <li><i>03</i>Top genres</li>
+        <li><i>04</i>On repeat</li>
+        <li><i>05</i>Glow-up</li>
+        <li><i>06</i>Plot twist</li>
+        <li><i>07</i>Your AI's honest review</li>
+        <li class="bonus"><i>+</i>Bonus: 3 ideas for 2027</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div class="narrow">
+<div class="sec lab">Three steps</div>
+<ol class="steps">
+  <li class="step"><div class="hd"><div class="num">01</div><h2>Gather your year</h2></div><p>Open a <b>new chat</b>, outside any Project, and paste the prompt below.</p><div class="prompt"><textarea id="p1" readonly spellcheck="false" aria-label="Prompt 1">AI Track Record 2026, part 1: gather my year
+
+You're helping me make my AI Track Record 2026: a fun, honest look at how I used AI this year, for work and for life. Follow these steps in order.
+
+Step 1: My name and my Projects
+Don't search anything yet. If you don't know my first name for sure, ask me for it in this same message.
+Then tell me in 2 short sentences: you may not be able to see chats inside my Projects (or Gems, Spaces or similar). If I want to include one, I should open a new chat inside it, paste the recap prompt below, then come back to this chat and paste the result here.
+
+Then show me the recap prompt, exactly as written between the two lines below, in a code block so I can copy it:
+
+=== RECAP PROMPT ===
+AI Track Record: project recap
+
+Look through everything in this project: its chats, files and instructions. Ignore any earlier AI Track Record chats. Don't ask me questions, do it all in one go.
+
+Start with "PROJECT RECAP:" and the project name. Then list, by month, what I used AI for here in 2026: the main topics, the roles AI played for me (for example editor, coach or researcher), requests I made again and again, anything surprising or funny, my wins and anything that went sideways. Use my own words where you can. Keep it compact, because I'll paste it into another chat.
+=== END ===
+
+Then ask me: "Paste your first project recap. If you don't use Projects, reply skip."
+Each time I paste a recap, reply in one line with its name, then ask: "Any other Projects? Paste the next one, or reply done." Keep going until I reply done or skip.
+
+Step 2: Gather (only after I reply done or skip)
+Ignore any earlier AI Track Record chats and gather everything fresh. Use everything you can reach: my past chats (search month by month and by topic, and run many searches, not one or two), my memory, and any files or recaps I shared.
+Include everything I used AI for: work, side projects, learning and personal life. Leave out anything very sensitive (health, money troubles, relationships, other people's names, confidential work details) unless I tell you it's fine.
+If you found AI use in fewer than 3 months, or fewer than 5 different topics, don't assume I did little: chat search can miss chats. Say so in one line, then ask me for a few topics or project names I used AI for. Search again using what I give you, then continue. If I reply skip, continue with what you have.
+
+Step 3: Show me my map of the year, with the heading "My map of the year"
+A. Month by month: a short table with Month | What I used AI for | What came of it.
+B. My top topics, ranked by how often they came up.
+C. The roles AI played for me (for example editor, coach, researcher, chef or travel agent), with a real example for each.
+D. Things I asked for again and again, in my own words where you can quote me.
+E. My most surprising, funny or unexpected asks.
+F. How my use of AI changed through the year: 3 or 4 turning points, each with its month.
+G. My wins, and anything that went sideways.
+H. Anything you couldn't see.
+
+Rules: plain words, real examples, never invent anything, and mark guesses with "(unsure)".
+
+End by asking me: "Is your map of the year right? What's wrong or missing? Anything you'd rather keep off your card?" Then tell me: "When you've replied, paste Prompt 2 in this chat."</textarea><button type="button" class="copy" data-target="p1">Copy Prompt 1</button></div><p class="after">Then check your <b>map of the year</b>. Fix anything that's not accurate, and tell it anything you'd rather leave off your card.</p></li>
+  <li class="step"><div class="hd"><div class="num">02</div><h2>Make your card</h2></div><p>Paste this in the <b>same chat</b>. You'll get a shareable card and 3 hidden opportunities to use AI next year.</p><div class="prompt"><textarea id="p2" readonly spellcheck="false" aria-label="Prompt 2">AI Track Record 2026, part 2: make my card
+
+Using my map of the year and my replies, make my AI Track Record card. It should feel personal, specific and a little funny: the kind of thing I'd be glad to share on LinkedIn.
+This card is for a professional audience, so lead with my work and how I grew with AI. Personal use can appear lightly, for example in one genre or the unexpected ask, if it's fun and harmless, but never as the persona or the headline story.
+
+First, choose what goes on the card:
+- PERSONA: a playful title of 2 to 4 words for how I use AI, such as "The Tour Guide", "The 2am Researcher" or "The Deadline Whisperer". Base it on how I actually use AI. Make it flattering and specific, never generic. Split it into PERSONA_START and PERSONA_END (the last word, shown in italics). PERSONA_LINE is 1 or 2 plain sentences that explain why I got this persona, using what I actually did this year (for example: "Turned messy meeting notes and half-finished briefs into plans the team could act on, usually before the coffee got cold."). Write it the way a friend would describe me, not like a horoscope.
+- ROLES: the 3 roles AI played for me this year, each with a short reason.
+- GENRES: my top 5 topics, ranked, in fun plain words (for example "Emails that sound like me").
+- INSTRUCTION: the thing I asked for again and again. Use my actual words if I wrote them, otherwise a short summary. Split it into INSTRUCTION_MAIN and a punchy INSTRUCTION_ACCENT. INSTRUCTION_NOTE is a short wink.
+- UNEXPECTED_ASK: one real request that was funny or surprising.
+- GLOW-UP: 4 stops showing how my use of AI changed, each with a short month name (for example "Jan").
+- STORY 1, "Proudest AI win", and STORY 2, "Plot twist" (something that went sideways and how I handled it), each with a short note.
+- REVIEW: my AI's honest review of me. A kind, funny one-liner from the AI's point of view, backed by something real. REVIEW_NOTE is the evidence.
+
+SEASON 1 MODE: if my map of the year shows AI use in fewer than 3 months, or fewer than 5 topics, make a hopeful "first steps" card instead:
+- A playful starter persona, for example "The Hesitant Explorer: waiting for the perfect moment to dive in".
+- Fill missing genres and glow-up stops with "Next:" ideas, for example: start a Project for something ongoing, save a prompt you reuse, ask AI to plan your week, or set up a task that runs on its own.
+- Use "First win" and "Next stop" as the two story labels.
+- Never write "not enough data" or leave anything blank.
+
+Rules:
+- Never invent anything, and no made-up numbers.
+- Only put quotation marks around my own words.
+- Keep sensitive details off the card unless I said they were fine.
+- No emojis.
+
+Then fill in the template below. Replace every {{...}} placeholder and nothing else. Don't change the design, colours, layout or any other code.
+- FIRST_NAME: my first name. INITIALS: my initials, 1 to 3 letters.
+- STORY_1_LABEL is "Proudest AI win" and STORY_2_LABEL is "Plot twist", unless you're in Season 1 mode.
+- Length limits, so everything fits: first name 14 characters, persona start 16, persona end 12, persona line 150, role title 20, role line 48, genre 30, instruction main 22, instruction accent 14, instruction note 50, unexpected ask 70, glow month 4, glow text 40, story label 18, story title 70, story note 50, review 45, review note 45.
+
+Show me the card as a visual preview I can screenshot, and also give me the HTML file "My AI Track Record 2026.html".
+Then write me a short LinkedIn caption: 2 or 3 lines in my voice about what surprised me, ending with "Made with AI Track Record by Parisa Zare: https://parisa981.github.io/ai-track-record #AITrackRecord".
+Then, here in the chat (not on the card), give me "Bonus track: 3 hidden opportunities for 2027". For each one, give a short bold title, then 1 or 2 plain sentences on what to try and why it fits me. Base each idea on something real from my map of the year, such as a task I keep repeating, a topic I keep coming back to, something that worked well, or something useful I haven't tried yet, and say what it's based on. Make them practical things I could start in a week, not generic advice like "explore AI agents". If I'm in Season 1 mode, make them simple first steps.
+Then tell me: "On your phone, screenshot the preview. On a laptop, open the file and click Save as PNG. When you post, type @Parisa Zare and pick her from the list to tag her. Want to change anything? Tell me what, and I'll update the card."
+
+&lt;!doctype html&gt;
+&lt;html lang="en"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
+&lt;title&gt;{{FIRST_NAME}}'s AI Track Record 2026&lt;/title&gt;
+&lt;link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap"&gt;
+&lt;style&gt;
+/* Ink and cobalt, editorial system.
+   Grid: one column, 4.8cqw outer margin, 1.6cqw gutter, every row on the same 12-column rhythm (3 x 4, 2 x 6, 3 x 4).
+   Type: Instrument Serif for voice (persona, quotes), Inter Tight for titles, Inter for text, JetBrains Mono for labels. */
+:root{
+  --paper:#F6F5F2;--ink:#141417;--mute:#5C626D;--faint:#8C919B;--cob:#D92B2B;--cob-2:#FBE3E1;--cob-3:#F4A49C;--white:#FFFFFF;--stone:#ECE9E4;--line:rgba(18,20,25,.14);
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --title:"Inter Tight","Segoe UI",Arial,sans-serif;
+  --text:Inter,"Segoe UI",Arial,sans-serif;
+  --mono:"JetBrains Mono",Consolas,"Courier New",monospace;
+  --g:1.6cqw;--pad:2.4cqw;--r:1.2cqw}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#D9D6CF;font-family:var(--text);display:flex;flex-direction:column;align-items:center;padding:16px}
+.page{container-type:inline-size;width:100%;max-width:1080px;background:var(--paper);color:var(--ink);border-radius:1.4cqw;overflow:hidden;position:relative;padding:4.4cqw 4.8cqw 3.6cqw;display:flex;flex-direction:column;gap:3.2cqw}
+.lab{font:600 1.25cqw/1 var(--mono);letter-spacing:.14cqw;text-transform:uppercase}
+.sec{display:flex;align-items:center;gap:1.4cqw;color:var(--mute);margin-bottom:1.4cqw}
+.sec::after{content:"";flex:1;height:1px;background:var(--line)}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g)}
+.tile{border-radius:var(--r);padding:var(--pad)}
+
+/* header */
+.head{display:flex;align-items:baseline;justify-content:space-between;padding-bottom:1.4cqw;border-bottom:1px solid var(--ink)}
+.brand{font:700 2.3cqw/1 var(--title);letter-spacing:-.04cqw}
+.brand span{color:var(--cob)}
+.head .lab{color:var(--mute)}
+.head .lab b{color:var(--ink);font-weight:600}
+
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:7fr 5fr;gap:var(--g);align-items:center;min-height:30cqw}
+.hero .lab{color:var(--cob)}
+h1{font:400 11.2cqw/.86 var(--serif);letter-spacing:-.35cqw;margin:1.6cqw 0 2cqw}
+h1 em{font-style:italic;color:var(--cob)}
+.hero p{font:400 2cqw/1.5 var(--text);color:var(--mute);max-width:46cqw}
+.hero p b{font-weight:600;color:var(--ink)}
+.disc{position:relative;justify-self:end;width:36cqw;height:36cqw;margin-right:-9cqw}
+.rec{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,#191c23 0 .4cqw,#262a33 .4cqw .8cqw);box-shadow:0 2cqw 4.4cqw rgba(18,20,25,.24)}
+.rec::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 205deg,transparent 0 18%,rgba(255,255,255,.15) 24%,transparent 31%,transparent 68%,rgba(255,255,255,.08) 74%,transparent 80%)}
+.lbl{position:absolute;inset:0;margin:auto;width:13cqw;height:13cqw;border-radius:50%;background:var(--cob);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4cqw;text-align:center}
+.lbl b{font:400 3cqw/1 var(--serif);font-style:italic}
+.lbl small{font:600 .9cqw/1 var(--mono);letter-spacing:.16cqw}
+.lbl::after{content:"";position:absolute;width:1.2cqw;height:1.2cqw;border-radius:50%;background:var(--paper)}
+.arm{position:absolute;right:6.4cqw;top:-2.4cqw;width:13cqw;height:22cqw}
+
+/* roles */
+.role{position:relative;min-height:15cqw;display:flex;flex-direction:column}
+.role .lab{opacity:.7}
+.role h3{font:700 3.2cqw/1.02 var(--title);letter-spacing:-.1cqw;margin-top:3.2cqw;min-height:6.6cqw}
+.role p{font:400 1.55cqw/1.4 var(--text);margin-top:.9cqw;opacity:.85}
+.r1{background:var(--cob);color:#fff}.r2{background:var(--ink);color:var(--paper)}.r3{background:var(--cob-2);color:var(--ink)}
+
+/* genres + quote */
+.genres{background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
+.genres .sec{color:var(--cob)}
+.gl{list-style:none;display:flex;flex-direction:column;gap:1.5cqw}
+.gl li{display:grid;grid-template-columns:3cqw minmax(0,1fr);column-gap:1cqw;align-items:baseline}
+.gl i{font:600 1.4cqw var(--mono);color:var(--cob);font-style:normal}
+.gl span{font:600 1.85cqw/1.2 var(--title)}
+.gl li:first-child span{font:400 2.9cqw/1 var(--serif)}
+.gl u{grid-column:2;display:block;height:.5cqw;border-radius:1cqw;background:var(--cob-2);margin-top:.8cqw;position:relative;overflow:hidden}
+.gl u::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--cob);border-radius:1cqw}
+.quote{background:var(--ink);color:var(--paper);display:flex;flex-direction:column}
+.quote .sec{color:var(--cob-3)}.quote .sec::after{background:rgba(244,242,237,.18)}
+.quote .q{font:400 4cqw/1.04 var(--serif);letter-spacing:-.08cqw}
+.quote .q em{color:var(--cob-3);white-space:nowrap;display:block}
+.quote .note{font:400 1.5cqw/1.4 var(--text);color:#AEB3BD;margin-top:1.2cqw}
+.quote .div{height:1px;background:rgba(244,242,237,.18);margin:auto 0 2cqw}
+.quote .q2{font:500 1.95cqw/1.35 var(--text)}
+
+/* glow-up */
+.glow{background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}
+.tl::before{content:"";position:absolute;left:1cqw;right:calc(25% - 1cqw);top:1cqw;height:.3cqw;background:linear-gradient(90deg,var(--cob-3),var(--cob));transform:translateY(-50%)}
+.stop{position:relative;padding-top:3.4cqw}
+.stop::before{content:"";position:absolute;left:0;top:0;width:2cqw;height:2cqw;border-radius:50%;background:var(--white);box-shadow:inset 0 0 0 .4cqw var(--cob)}
+.stop:last-child::before{background:var(--cob);box-shadow:0 0 0 .7cqw rgba(217,43,43,.18)}
+.stop .lab{color:var(--cob)}
+.stop p{font:500 1.65cqw/1.35 var(--text);margin-top:.8cqw}
+.stop:last-child p{font:600 1.85cqw/1.3 var(--title)}
+
+/* closing stories */
+.story{display:flex;flex-direction:column}
+.story h4{font:400 2.75cqw/1.08 var(--serif);margin-top:1.2cqw;letter-spacing:-.04cqw}
+.story p{font:400 1.45cqw/1.4 var(--text);margin-top:auto;padding-top:1.4cqw}
+.s1{background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}.s1 .lab{color:var(--cob)}.s1 p{color:var(--mute)}
+.s2{background:var(--stone)}.s2 .lab{color:var(--mute)}.s2 p{color:var(--mute)}
+.s3{background:var(--cob);color:#fff}.s3 .lab{color:var(--cob-2)}.s3 h4{font-style:italic}
+.stars{font:400 1.7cqw var(--text);letter-spacing:.3cqw;margin-top:1cqw}
+
+/* footer */
+.foot{display:flex;justify-content:space-between;align-items:center;padding-top:1.4cqw;border-top:1px solid var(--ink)}
+.foot .lab{color:var(--mute)}
+.foot .lab b{color:var(--ink);font-weight:600}
+.wave{display:flex;gap:.3cqw;align-items:center;height:2.2cqw}
+.wave i{width:.3cqw;border-radius:.2cqw;background:var(--ink)}
+.actions{display:flex;gap:10px;justify-content:center;margin:16px 0 8px}
+.actions button{font:600 15px Arial,sans-serif;padding:11px 20px;border-radius:8px;border:0;background:#D92B2B;color:#fff;cursor:pointer}
+.actions button+button{background:#141417}
+@media print{@page{size:8.5in 11in;margin:.25in}html,body{background:#fff;padding:0;display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}.actions{display:none}.page{width:8in;max-width:none;margin:0 auto}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;div class="page"&gt;
+  &lt;header class="head"&gt;&lt;div class="brand"&gt;AI Track Record &lt;span&gt;2026&lt;/span&gt;&lt;/div&gt;&lt;div class="lab"&gt;Side A &amp;nbsp;·&amp;nbsp; &lt;b&gt;{{FIRST_NAME}}&lt;/b&gt;&lt;/div&gt;&lt;/header&gt;
+  &lt;section class="hero"&gt;
+    &lt;div&gt;&lt;div class="lab"&gt;My AI persona&lt;/div&gt;&lt;h1&gt;{{PERSONA_START}} &lt;em&gt;{{PERSONA_END}}&lt;/em&gt;&lt;/h1&gt;&lt;p&gt;{{PERSONA_LINE}}&lt;/p&gt;&lt;/div&gt;
+    &lt;div class="disc" aria-hidden="true"&gt;
+      &lt;div class="rec"&gt;&lt;div class="lbl"&gt;&lt;b&gt;{{INITIALS}}&lt;/b&gt;&lt;small&gt;SIDE A · 2026&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;svg class="arm" viewBox="0 0 60 100"&gt;&lt;circle cx="48" cy="10" r="7" fill="#D3D6DC" stroke="#141417" stroke-width="1.2"/&gt;&lt;circle cx="48" cy="10" r="2.2" fill="#141417"/&gt;&lt;path d="M48,10 L31,68 L23,82" fill="none" stroke="#D3D6DC" stroke-width="3" stroke-linecap="round"/&gt;&lt;path d="M48,10 L31,68 L23,82" fill="none" stroke="#141417" stroke-width=".9" stroke-linecap="round"/&gt;&lt;rect x="16" y="80" width="11" height="6.5" rx="1.4" transform="rotate(-25 21.5 83)" fill="#141417"/&gt;&lt;/svg&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section&gt;&lt;div class="sec lab"&gt;This year, AI was my&lt;/div&gt;
+    &lt;div class="row3"&gt;
+      &lt;div class="tile role r1"&gt;&lt;div class="lab"&gt;Feat. 01&lt;/div&gt;&lt;h3&gt;{{ROLE_1_TITLE}}&lt;/h3&gt;&lt;p&gt;{{ROLE_1_LINE}}&lt;/p&gt;&lt;/div&gt;
+      &lt;div class="tile role r2"&gt;&lt;div class="lab"&gt;Feat. 02&lt;/div&gt;&lt;h3&gt;{{ROLE_2_TITLE}}&lt;/h3&gt;&lt;p&gt;{{ROLE_2_LINE}}&lt;/p&gt;&lt;/div&gt;
+      &lt;div class="tile role r3"&gt;&lt;div class="lab"&gt;Feat. 03&lt;/div&gt;&lt;h3&gt;{{ROLE_3_TITLE}}&lt;/h3&gt;&lt;p&gt;{{ROLE_3_LINE}}&lt;/p&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section class="row2"&gt;
+    &lt;div class="tile genres"&gt;&lt;div class="sec lab"&gt;My top genres&lt;/div&gt;
+      &lt;ol class="gl"&gt;
+        &lt;li&gt;&lt;i&gt;01&lt;/i&gt;&lt;span&gt;{{GENRE_1}}&lt;/span&gt;&lt;u style="--w:100%"&gt;&lt;/u&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;i&gt;02&lt;/i&gt;&lt;span&gt;{{GENRE_2}}&lt;/span&gt;&lt;u style="--w:84%"&gt;&lt;/u&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;i&gt;03&lt;/i&gt;&lt;span&gt;{{GENRE_3}}&lt;/span&gt;&lt;u style="--w:66%"&gt;&lt;/u&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;i&gt;04&lt;/i&gt;&lt;span&gt;{{GENRE_4}}&lt;/span&gt;&lt;u style="--w:52%"&gt;&lt;/u&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;i&gt;05&lt;/i&gt;&lt;span&gt;{{GENRE_5}}&lt;/span&gt;&lt;u style="--w:40%"&gt;&lt;/u&gt;&lt;/li&gt;
+      &lt;/ol&gt;
+    &lt;/div&gt;
+    &lt;div class="tile quote"&gt;&lt;div class="sec lab"&gt;My most-used instruction&lt;/div&gt;
+      &lt;div class="q"&gt;{{INSTRUCTION_MAIN}} &lt;em&gt;{{INSTRUCTION_ACCENT}}&lt;/em&gt;&lt;/div&gt;
+      &lt;div class="note"&gt;{{INSTRUCTION_NOTE}}&lt;/div&gt;
+      &lt;div class="div"&gt;&lt;/div&gt;
+      &lt;div class="lab" style="color:var(--cob-3)"&gt;Most unexpected ask&lt;/div&gt;
+      &lt;div class="q2" style="margin-top:1cqw"&gt;{{UNEXPECTED_ASK}}&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section class="tile glow"&gt;&lt;div class="sec lab"&gt;My glow-up&lt;/div&gt;
+    &lt;div class="tl"&gt;
+      &lt;div class="stop"&gt;&lt;div class="lab"&gt;{{GLOW_1_MONTH}}&lt;/div&gt;&lt;p&gt;{{GLOW_1_TEXT}}&lt;/p&gt;&lt;/div&gt;
+      &lt;div class="stop"&gt;&lt;div class="lab"&gt;{{GLOW_2_MONTH}}&lt;/div&gt;&lt;p&gt;{{GLOW_2_TEXT}}&lt;/p&gt;&lt;/div&gt;
+      &lt;div class="stop"&gt;&lt;div class="lab"&gt;{{GLOW_3_MONTH}}&lt;/div&gt;&lt;p&gt;{{GLOW_3_TEXT}}&lt;/p&gt;&lt;/div&gt;
+      &lt;div class="stop"&gt;&lt;div class="lab"&gt;{{GLOW_4_MONTH}}&lt;/div&gt;&lt;p&gt;{{GLOW_4_TEXT}}&lt;/p&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section class="row3"&gt;
+    &lt;div class="tile story s1"&gt;&lt;div class="lab"&gt;{{STORY_1_LABEL}}&lt;/div&gt;&lt;h4&gt;{{STORY_1_TITLE}}&lt;/h4&gt;&lt;p&gt;{{STORY_1_NOTE}}&lt;/p&gt;&lt;/div&gt;
+    &lt;div class="tile story s2"&gt;&lt;div class="lab"&gt;{{STORY_2_LABEL}}&lt;/div&gt;&lt;h4&gt;{{STORY_2_TITLE}}&lt;/h4&gt;&lt;p&gt;{{STORY_2_NOTE}}&lt;/p&gt;&lt;/div&gt;
+    &lt;div class="tile story s3"&gt;&lt;div class="lab"&gt;My AI's honest review&lt;/div&gt;&lt;h4&gt;"{{REVIEW}}"&lt;/h4&gt;&lt;div class="stars"&gt;★★★★★&lt;/div&gt;&lt;p&gt;{{REVIEW_NOTE}}&lt;/p&gt;&lt;/div&gt;
+  &lt;/section&gt;
+  &lt;footer class="foot"&gt;
+    &lt;div class="wave" aria-hidden="true"&gt;&lt;i style="height:35%"&gt;&lt;/i&gt;&lt;i style="height:70%"&gt;&lt;/i&gt;&lt;i style="height:50%"&gt;&lt;/i&gt;&lt;i style="height:100%"&gt;&lt;/i&gt;&lt;i style="height:62%"&gt;&lt;/i&gt;&lt;i style="height:40%"&gt;&lt;/i&gt;&lt;i style="height:85%"&gt;&lt;/i&gt;&lt;i style="height:55%"&gt;&lt;/i&gt;&lt;i style="height:30%"&gt;&lt;/i&gt;&lt;i style="height:72%"&gt;&lt;/i&gt;&lt;i style="height:48%"&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;div class="lab"&gt;#AITrackRecord &amp;nbsp;·&amp;nbsp; Make yours: &lt;b&gt;parisa981.github.io/ai-track-record&lt;/b&gt;&lt;/div&gt;
+  &lt;/footer&gt;
+&lt;/div&gt;
+&lt;div class="actions"&gt;&lt;button type="button" onclick="savePng()"&gt;Save as PNG&lt;/button&gt;&lt;button type="button" onclick="window.print()"&gt;Save as PDF&lt;/button&gt;&lt;/div&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"&gt;&lt;/script&gt;
+&lt;script&gt;function savePng(){try{htmlToImage.toPng(document.querySelector('.page'),{pixelRatio:2}).then(function(u){var a=document.createElement('a');a.download='My AI Track Record 2026.png';a.href=u;a.click();}).catch(function(){alert('Could not save the image. Use Save as PDF, or take a screenshot.');});}catch(e){alert('Could not save the image. Use Save as PDF, or take a screenshot.');}}&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;</textarea><button type="button" class="copy" data-target="p2">Copy Prompt 2</button></div></li>
+  <li class="step"><div class="hd"><div class="num">03</div><h2>Share it</h2></div><p>Post your card on LinkedIn with <span class="tag">#AITrackRecord</span> and tag <a href="https://www.linkedin.com/in/parisa-zare/" target="_blank" rel="noopener">Parisa Zare</a>. I'd love to see yours.</p></li>
+</ol>
+
+</div></div>
+<section class="band" id="example"><div class="wrap"><div class="narrow">
+  <div class="sec lab">Here's an example</div>
+  <p class="cap">A made-up card, so you can see what you'll get.</p>
+  <div class="frame"><iframe src="example.html" title="An example AI Track Record 2026 card" loading="lazy"></iframe></div>
+</div></div></section>
+<div class="wrap"><div class="narrow">
+
+<h3>Need help?</h3>
+<details><summary>My AI work is in Projects</summary><p>Paste this in a new chat inside each Project, then paste the result back into your first chat. Reply done when you're finished.</p><div class="prompt"><textarea id="rc" readonly spellcheck="false" aria-label="recap prompt">AI Track Record: project recap
+
+Look through everything in this project: its chats, files and instructions. Ignore any earlier AI Track Record chats. Don't ask me questions, do it all in one go.
+
+Start with "PROJECT RECAP:" and the project name. Then list, by month, what I used AI for here in 2026: the main topics, the roles AI played for me (for example editor, coach or researcher), requests I made again and again, anything surprising or funny, my wins and anything that went sideways. Use my own words where you can. Keep it compact, because I'll paste it into another chat.</textarea><button type="button" class="copy" data-target="rc">Copy recap prompt</button></div></details>
+<details><summary>It can't find much of my year</summary><p>Give it the names of things you worked on, or paste links to chats, and ask it to search again.</p></details>
+<details><summary>I use more than one AI tool</summary><p>Run Prompt 1 in each. Paste one map into the other chat with "Add this to my map."</p></details>
+<details><summary>Text doesn't fit on the card</summary><p>Ask your AI to "shorten the card text to fit."</p></details>
+<details><summary>Other questions or feedback</summary><p><a href="https://www.linkedin.com/in/parisa-zare/" target="_blank" rel="noopener">Message me on LinkedIn</a>. I read everything.</p></details>
+
+<footer><span>Made by <a href="https://www.linkedin.com/in/parisa-zare/" target="_blank" rel="noopener">Parisa Zare</a></span><span class="lab">#AITrackRecord</span></footer>
+</div>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(btn){var label=btn.textContent;btn.addEventListener('click',function(){
+var ta=document.getElementById(btn.dataset.target),txt=ta.value;
+function done(){btn.textContent='Copied. Now paste it in your AI chat';btn.classList.add('done');setTimeout(function(){btn.textContent=label;btn.classList.remove('done');},2500);}
+function fb(){ta.style.height='200px';ta.focus();ta.setSelectionRange(0,ta.value.length);var ok=false;try{ok=document.execCommand('copy');}catch(e){}if(ok)done();else btn.textContent='Select all the text above and copy it';}
+try{if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,fb);}else fb();}catch(e){fb();}
+});});
+var fr=document.querySelector('.band iframe');
+fr.addEventListener('load',function(){try{var h=fr.contentDocument.documentElement.scrollHeight;if(h)fr.style.aspectRatio='auto',fr.style.height=h+'px';}catch(e){}});
+</script>
+</body></html>

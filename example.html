@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sam's AI Track Record 2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+/* Ink and cobalt, editorial system.
+   Grid: one column, 4.8cqw outer margin, 1.6cqw gutter, every row on the same 12-column rhythm (3 x 4, 2 x 6, 3 x 4).
+   Type: Instrument Serif for voice (persona, quotes), Inter Tight for titles, Inter for text, JetBrains Mono for labels. */
+:root{
+  --paper:#F6F5F2;--ink:#141417;--mute:#5C626D;--faint:#8C919B;--cob:#D92B2B;--cob-2:#FBE3E1;--cob-3:#F4A49C;--white:#FFFFFF;--stone:#ECE9E4;--line:rgba(18,20,25,.14);
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --title:"Inter Tight","Segoe UI",Arial,sans-serif;
+  --text:Inter,"Segoe UI",Arial,sans-serif;
+  --mono:"JetBrains Mono",Consolas,"Courier New",monospace;
+  --g:1.6cqw;--pad:2.4cqw;--r:1.2cqw}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:transparent;font-family:var(--text);padding:0}
+.page{container-type:inline-size;width:100%;max-width:1080px;background:var(--paper);color:var(--ink);border-radius:1.4cqw;overflow:hidden;position:relative;padding:4.4cqw 4.8cqw 3.6cqw;display:flex;flex-direction:column;gap:3.2cqw}
+.lab{font:600 1.25cqw/1 var(--mono);letter-spacing:.14cqw;text-transform:uppercase}
+.sec{display:flex;align-items:center;gap:1.4cqw;color:var(--mute);margin-bottom:1.4cqw}
+.sec::after{content:"";flex:1;height:1px;background:var(--line)}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g)}
+.tile{border-radius:var(--r);padding:var(--pad)}
+
+/* header */
+.head{display:flex;align-items:baseline;justify-content:space-between;padding-bottom:1.4cqw;border-bottom:1px solid var(--ink)}
+.brand{font:700 2.3cqw/1 var(--title);letter-spacing:-.04cqw}
+.brand span{color:var(--cob)}
+.head .lab{color:var(--mute)}
+.head .lab b{color:var(--ink);font-weight:600}
+
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:7fr 5fr;gap:var(--g);align-items:center;min-height:30cqw}
+.hero .lab{color:var(--cob)}
+h1{font:400 11.2cqw/.86 var(--serif);letter-spacing:-.35cqw;margin:1.6cqw 0 2cqw}
+h1 em{font-style:italic;color:var(--cob)}
+.hero p{font:400 2cqw/1.5 var(--text);color:var(--mute);max-width:46cqw}
+.hero p b{font-weight:600;color:var(--ink)}
+.disc{position:relative;justify-self:end;width:36cqw;height:36cqw;margin-right:-9cqw}
+.rec{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,#191c23 0 .4cqw,#262a33 .4cqw .8cqw);box-shadow:0 2cqw 4.4cqw rgba(18,20,25,.24)}
+.rec::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 205deg,transparent 0 18%,rgba(255,255,255,.15) 24%,transparent 31%,transparent 68%,rgba(255,255,255,.08) 74%,transparent 80%)}
+.lbl{position:absolute;inset:0;margin:auto;width:13cqw;height:13cqw;border-radius:50%;background:var(--cob);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4cqw;text-align:center}
+.lbl b{font:400 3cqw/1 var(--serif);font-style:italic}
+.lbl small{font:600 .9cqw/1 var(--mono);letter-spacing:.16cqw}
+.lbl::after{content:"";position:absolute;width:1.2cqw;height:1.2cqw;border-radius:50%;background:var(--paper)}
+.arm{position:absolute;right:6.4cqw;top:-2.4cqw;width:13cqw;height:22cqw}
+
+/* roles */
+.role{position:relative;min-height:15cqw;display:flex;flex-direction:column}
+.role .lab{opacity:.7}
+.role h3{font:700 3.2cqw/1.02 var(--title);letter-spacing:-.1cqw;margin-top:3.2cqw;min-height:6.6cqw}
+.role p{font:400 1.55cqw/1.4 var(--text);margin-top:.9cqw;opacity:.85}
+.r1{background:var(--cob);color:#fff}.r2{background:var(--ink);color:var(--paper)}.r3{background:var(--cob-2);color:var(--ink)}
+
+/* genres + quote */
+.genres{background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
+.genres .sec{color:var(--cob)}
+.gl{list-style:none;display:flex;flex-direction:column;gap:1.5cqw}
+.gl li{display:grid;grid-template-columns:3cqw minmax(0,1fr);column-gap:1cqw;align-items:baseline}
+.gl i{font:600 1.4cqw var(--mono);color:var(--cob);font-style:normal}
+.gl span{font:600 1.85cqw/1.2 var(--title)}
+.gl li:first-child span{font:400 2.9cqw/1 var(--serif)}
+.gl u{grid-column:2;display:block;height:.5cqw;border-radius:1cqw;background:var(--cob-2);margin-top:.8cqw;position:relative;overflow:hidden}
+.gl u::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--cob);border-radius:1cqw}
+.quote{background:var(--ink);color:var(--paper);display:flex;flex-direction:column}
+.quote .sec{color:var(--cob-3)}.quote .sec::after{background:rgba(244,242,237,.18)}
+.quote .q{font:400 4cqw/1.04 var(--serif);letter-spacing:-.08cqw}
+.quote .q em{color:var(--cob-3);white-space:nowrap;display:block}
+.quote .note{font:400 1.5cqw/1.4 var(--text);color:#AEB3BD;margin-top:1.2cqw}
+.quote .div{height:1px;background:rgba(244,242,237,.18);margin:auto 0 2cqw}
+.quote .q2{font:500 1.95cqw/1.35 var(--text)}
+
+/* glow-up */
+.glow{background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}
+.tl::before{content:"";position:absolute;left:1cqw;right:calc(25% - 1cqw);top:1cqw;height:.3cqw;background:linear-gradient(90deg,var(--cob-3),var(--cob));transform:translateY(-50%)}
+.stop{position:relative;padding-top:3.4cqw}
+.stop::before{content:"";position:absolute;left:0;top:0;width:2cqw;height:2cqw;border-radius:50%;background:var(--white);box-shadow:inset 0 0 0 .4cqw var(--cob)}
+.stop:last-child::before{background:var(--cob);box-shadow:0 0 0 .7cqw rgba(217,43,43,.18)}
+.stop .lab{color:var(--cob)}
+.stop p{font:500 1.65cqw/1.35 var(--text);margin-top:.8cqw}
+.stop:last-child p{font:600 1.85cqw/1.3 var(--title)}
+
+/* closing stories */
+.story{display:flex;flex-direction:column}
+.story h4{font:400 2.75cqw/1.08 var(--serif);margin-top:1.2cqw;letter-spacing:-.04cqw}
+.story p{font:400 1.45cqw/1.4 var(--text);margin-top:auto;padding-top:1.4cqw}
+.s1{background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}.s1 .lab{color:var(--cob)}.s1 p{color:var(--mute)}
+.s2{background:var(--stone)}.s2 .lab{color:var(--mute)}.s2 p{color:var(--mute)}
+.s3{background:var(--cob);color:#fff}.s3 .lab{color:var(--cob-2)}.s3 h4{font-style:italic}
+.stars{font:400 1.7cqw var(--text);letter-spacing:.3cqw;margin-top:1cqw}
+
+/* footer */
+.foot{display:flex;justify-content:space-between;align-items:center;padding-top:1.4cqw;border-top:1px solid var(--ink)}
+.foot .lab{color:var(--mute)}
+.foot .lab b{color:var(--ink);font-weight:600}
+.wave{display:flex;gap:.3cqw;align-items:center;height:2.2cqw}
+.wave i{width:.3cqw;border-radius:.2cqw;background:var(--ink)}
+.actions{display:flex;gap:10px;justify-content:center;margin:16px 0 8px}
+.actions button{font:600 15px Arial,sans-serif;padding:11px 20px;border-radius:8px;border:0;background:#D92B2B;color:#fff;cursor:pointer}
+.actions button+button{background:#141417}
+@media print{@page{size:8.5in 11in;margin:.25in}html,body{background:#fff;padding:0;display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}.actions{display:none}.page{width:8in;max-width:none;margin:0 auto}}
+</style></head><body>
+<div class="page">
+  <header class="head"><div class="brand">AI Track Record <span>2026</span></div><div class="lab">Side A &nbsp;·&nbsp; <b>Sam</b></div></header>
+  <section class="hero">
+    <div><div class="lab">My AI persona</div><h1>The Deadline <em>Whisperer</em></h1><p>Turned messy meeting notes and half-finished briefs into plans the team could act on, usually before the coffee got cold.</p></div>
+    <div class="disc" aria-hidden="true">
+      <div class="rec"><div class="lbl"><b>SK</b><small>SIDE A · 2026</small></div></div>
+      <svg class="arm" viewBox="0 0 60 100"><circle cx="48" cy="10" r="7" fill="#D3D6DC" stroke="#141417" stroke-width="1.2"/><circle cx="48" cy="10" r="2.2" fill="#141417"/><path d="M48,10 L31,68 L23,82" fill="none" stroke="#D3D6DC" stroke-width="3" stroke-linecap="round"/><path d="M48,10 L31,68 L23,82" fill="none" stroke="#141417" stroke-width=".9" stroke-linecap="round"/><rect x="16" y="80" width="11" height="6.5" rx="1.4" transform="rotate(-25 21.5 83)" fill="#141417"/></svg>
+    </div>
+  </section>
+  <section><div class="sec lab">This year, AI was my</div>
+    <div class="row3">
+      <div class="tile role r1"><div class="lab">Feat. 01</div><h3>Editor</h3><p>Turned rambling notes into updates people read</p></div>
+      <div class="tile role r2"><div class="lab">Feat. 02</div><h3>Sparring partner</h3><p>Poked holes in every plan before the client did</p></div>
+      <div class="tile role r3"><div class="lab">Feat. 03</div><h3>Interview coach</h3><p>Played the tough interviewer, again and again</p></div>
+    </div>
+  </section>
+  <section class="row2">
+    <div class="tile genres"><div class="sec lab">My top genres</div>
+      <ol class="gl">
+        <li><i>01</i><span>Campaign plans</span><u style="--w:100%"></u></li>
+        <li><i>02</i><span>Client proposals</span><u style="--w:84%"></u></li>
+        <li><i>03</i><span>Emails that sound human</span><u style="--w:66%"></u></li>
+        <li><i>04</i><span>Board-ready slides</span><u style="--w:52%"></u></li>
+        <li><i>05</i><span>Excel formulas</span><u style="--w:40%"></u></li>
+      </ol>
+    </div>
+    <div class="tile quote"><div class="sec lab">My most-used instruction</div>
+      <div class="q">Make it sound <em>like a human.</em></div>
+      <div class="note">Asked of emails, proposals and one very long cover letter.</div>
+      <div class="div"></div>
+      <div class="lab" style="color:var(--cob-3)">Most unexpected ask</div>
+      <div class="q2" style="margin-top:1cqw">A polite reply to a "per my last email" email</div>
+    </div>
+  </section>
+  <section class="tile glow"><div class="sec lab">My glow-up</div>
+    <div class="tl">
+      <div class="stop"><div class="lab">Jan</div><p>Asking AI for synonyms</p></div>
+      <div class="stop"><div class="lab">Apr</div><p>First full campaign brief</p></div>
+      <div class="stop"><div class="lab">Aug</div><p>A shared project for my team</p></div>
+      <div class="stop"><div class="lab">Dec</div><p>AI drafts my weekly report</p></div>
+    </div>
+  </section>
+  <section class="row3">
+    <div class="tile story s1"><div class="lab">Proudest AI win</div><h4>Landed the promotion after weeks of interview practice</h4><p>AI asked the questions I was dreading</p></div>
+    <div class="tile story s2"><div class="lab">Plot twist</div><h4>AI made up a statistic for a client deck</h4><p>Caught it in time. Now I check every number.</p></div>
+    <div class="tile story s3"><div class="lab">My AI's honest review</div><h4>"Great taste. Please stop saying quick question."</h4><div class="stars">★★★★★</div><p>It was never a quick question.</p></div>
+  </section>
+  <footer class="foot">
+    <div class="wave" aria-hidden="true"><i style="height:35%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:100%"></i><i style="height:62%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:72%"></i><i style="height:48%"></i></div>
+    <div class="lab">#AITrackRecord &nbsp;·&nbsp; Make yours: <b>parisa981.github.io/ai-track-record</b></div>
+  </footer>
+</div>
+</body></html>
