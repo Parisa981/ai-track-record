@@ -57,7 +57,7 @@ textarea{display:block;width:100%;height:92px;border:0;border-radius:10px;backgr
 .copy{display:block;width:100%;font:600 16px var(--text);background:var(--red);color:#fff;border:0;border-radius:10px;padding:14px;cursor:pointer}
 .copy:hover{background:var(--red-deep)}.copy:focus-visible{outline:3px solid var(--blush);outline-offset:2px}
 .copy.done{background:var(--ink)}
-.step p.after{margin-top:14px}
+.step p.after{margin-top:14px}.step p.after+p.after{margin-top:6px}
 .tag{display:inline-block;font:600 13px var(--mono);background:var(--blush);color:var(--ink);border-radius:6px;padding:2px 8px}
 /* example */
 .band{background:var(--ink);color:var(--paper);margin-top:64px;padding:52px 0 60px;position:relative}
@@ -78,7 +78,9 @@ footer a{color:var(--ink);font-weight:600;text-decoration-color:var(--red);text-
 @media (max-width:760px){
  .hero{grid-template-columns:1fr;gap:36px;padding:36px 0 48px}
  .album{width:78%;max-width:340px}
- .tracks{font-size:11.5px}
+ .tracks{font-size:11.5px;margin-top:auto;padding-top:16px}
+ .album{aspect-ratio:auto}
+ .sleeve{position:relative;inset:auto;min-height:100%}
  .step{padding:18px}
 }
 </style></head><body>
@@ -90,7 +92,7 @@ footer a{color:var(--ink);font-weight:600;text-decoration-color:var(--red);text-
     <div class="lab">Your year with AI, on the record</div>
     <h1>What's your <em>AI track record?</em></h1>
     <p class="sub">Turn a year of AI work into a card about how you really used it, plus 3 ideas for next year.</p>
-    <div class="chips"><span>Memory on</span><span>Any model</span><span>10 to 15 minutes</span></div>
+    <div class="chips"><span>Memory on</span><span>Any AI tool</span><span>10 to 15 minutes</span></div>
     <a class="peek" href="#example">See an example card</a>
   </div>
   <div class="album" aria-label="Album sleeve listing what your card includes">
@@ -140,8 +142,9 @@ Step 2: Gather (only after I reply done or skip)
 Ignore any earlier AI Track Record chats and gather everything fresh. Use everything you can reach: my past chats (search month by month and by topic, and run many searches, not one or two), my memory, and any files or recaps I shared.
 Include everything I used AI for: work, side projects, learning and personal life. Leave out anything very sensitive (health, money troubles, relationships, other people's names, confidential work details) unless I tell you it's fine.
 If you found AI use in fewer than 3 months, or fewer than 5 different topics, don't assume I did little: chat search can miss chats. Say so in one line, then ask me for a few topics or project names I used AI for. Search again using what I give you, then continue. If I reply skip, continue with what you have.
+If you can't see my past chats or memory at all, say so in one line and ask me to describe what I used AI for this year, by month or by topic. Build the map from my answers.
 
-Step 3: Show me my map of the year, with the heading "My map of the year"
+Step 3: Show me my map of the year, with the heading "My map of the year (from [the name of this AI tool])"
 A. Month by month: a short table with Month | What I used AI for | What came of it.
 B. My top topics, ranked by how often they came up.
 C. The roles AI played for me (for example editor, coach, researcher, chef or travel agent), with a real example for each.
@@ -153,10 +156,11 @@ H. Anything you couldn't see.
 
 Rules: plain words, real examples, never invent anything, and mark guesses with "(unsure)".
 
-End by asking me: "Is your map of the year right? What's wrong or missing? Anything you'd rather keep off your card?" Then tell me: "When you've replied, paste Prompt 2 in this chat."</textarea><button type="button" class="copy" data-target="p1">Copy Prompt 1</button></div><p class="after">Then check your <b>map of the year</b>. Fix anything that's not accurate, and tell it anything you'd rather leave off your card.</p></li>
-  <li class="step"><div class="hd"><div class="num">02</div><h2>Make your card</h2></div><p>Paste this in the <b>same chat</b>. You'll get a shareable card and 3 hidden opportunities to use AI next year.</p><div class="prompt"><textarea id="p2" readonly spellcheck="false" aria-label="Prompt 2">AI Track Record 2026, part 2: make my card
+End by asking me: "Is your map of the year right? What's wrong or missing? Anything you'd rather keep off your card?" Then tell me: "Use other AI tools too? Run Prompt 1 in each one and paste those maps here. When you're ready, paste Prompt 2 in this chat."
+If I paste a map of the year from another AI tool, add it to mine and treat it all as one year.</textarea><button type="button" class="copy" data-target="p1">Copy Prompt 1</button></div><p class="after">Then check your <b>map of the year</b>. Fix anything that's not accurate, and tell it anything you'd rather leave off your card.</p><p class="after">Use more than one AI tool? Run Prompt 1 in each, then paste those maps into this chat.</p></li>
+  <li class="step"><div class="hd"><div class="num">02</div><h2>Make your card</h2></div><p>Paste this in the <b>same chat</b>. You'll get your card and 3 hidden opportunities to use AI next year.</p><div class="prompt"><textarea id="p2" readonly spellcheck="false" aria-label="Prompt 2">AI Track Record 2026, part 2: make my card
 
-Using my map of the year and my replies, make my AI Track Record card. It should feel personal, specific and a little funny: the kind of thing I'd be glad to share on LinkedIn.
+Using my map of the year (including any maps I pasted from other AI tools) and my replies, make my AI Track Record card. It should feel personal, specific and a little funny: the kind of thing I'd be glad to share on LinkedIn.
 This card is for a professional audience, so lead with my work and how I grew with AI. Personal use can appear lightly, for example in one genre or the unexpected ask, if it's fun and harmless, but never as the persona or the headline story.
 
 First, choose what goes on the card:
@@ -181,15 +185,15 @@ Rules:
 - Keep sensitive details off the card unless I said they were fine.
 - No emojis.
 
-Then fill in the template below. Replace every {{...}} placeholder and nothing else. Don't change the design, colours, layout or any other code.
+Then make my card by filling in the template below. Replace every {{...}} placeholder and nothing else. Don't change the design, colours, layout or any other code. Don't redraw the card with Python, an image generator or anything else: always use this template.
 - FIRST_NAME: my first name. INITIALS: my initials, 1 to 3 letters.
 - STORY_1_LABEL is "Proudest AI win" and STORY_2_LABEL is "Plot twist", unless you're in Season 1 mode.
 - Length limits, so everything fits: first name 14 characters, persona start 16, persona end 12, persona line 150, role title 20, role line 48, genre 30, instruction main 22, instruction accent 14, instruction note 50, unexpected ask 70, glow month 4, glow text 40, story label 18, story title 70, story note 50, review 45, review note 45.
 
-Show me the card as a visual preview I can screenshot, and also give me the HTML file "My AI Track Record 2026.html".
+Show me the finished card as a visual preview right here in the chat (for example an artifact or canvas), and also give me the HTML file "My AI Track Record 2026.html" to download.
 Then write me a short LinkedIn caption: 2 or 3 lines in my voice about what surprised me, ending with "Made with AI Track Record by Parisa Zare: https://parisa981.github.io/ai-track-record #AITrackRecord".
 Then, here in the chat (not on the card), give me "Bonus track: 3 hidden opportunities for 2027". For each one, give a short bold title, then 1 or 2 plain sentences on what to try and why it fits me. Base each idea on something real from my map of the year, such as a task I keep repeating, a topic I keep coming back to, something that worked well, or something useful I haven't tried yet, and say what it's based on. Make them practical things I could start in a week, not generic advice like "explore AI agents". If I'm in Season 1 mode, make them simple first steps.
-Then tell me: "On your phone, screenshot the preview. On a laptop, open the file and click Save as PNG. When you post, type @Parisa Zare and pick her from the list to tag her. Want to change anything? Tell me what, and I'll update the card."
+Then tell me: "To save your card, screenshot the preview, or open the file in your browser and click Save as PNG. When you post, type @Parisa Zare and pick her from the list to tag her. Want to change anything? Tell me what, and I'll update the card."
 
 &lt;!doctype html&gt;
 &lt;html lang="en"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
@@ -350,7 +354,8 @@ h1 em{font-style:italic;color:var(--cob)}
 &lt;div class="actions"&gt;&lt;button type="button" onclick="savePng()"&gt;Save as PNG&lt;/button&gt;&lt;button type="button" onclick="window.print()"&gt;Save as PDF&lt;/button&gt;&lt;/div&gt;
 &lt;script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"&gt;&lt;/script&gt;
 &lt;script&gt;function savePng(){try{htmlToImage.toPng(document.querySelector('.page'),{pixelRatio:2}).then(function(u){var a=document.createElement('a');a.download='My AI Track Record 2026.png';a.href=u;a.click();}).catch(function(){alert('Could not save the image. Use Save as PDF, or take a screenshot.');});}catch(e){alert('Could not save the image. Use Save as PDF, or take a screenshot.');}}&lt;/script&gt;
-&lt;/body&gt;&lt;/html&gt;</textarea><button type="button" class="copy" data-target="p2">Copy Prompt 2</button></div></li>
+&lt;/body&gt;&lt;/html&gt;</textarea><button type="button" class="copy" data-target="p2">Copy Prompt 2</button></div>
+  <p class="after">Save your card: screenshot it, or open the file your AI gives you and click <b>Save as PNG</b>.</p></li>
   <li class="step"><div class="hd"><div class="num">03</div><h2>Share it</h2></div><p>Post your card on LinkedIn with <span class="tag">#AITrackRecord</span> and tag <a href="https://www.linkedin.com/in/parisa-zare/" target="_blank" rel="noopener">Parisa Zare</a>. I'd love to see yours.</p></li>
 </ol>
 
@@ -369,7 +374,8 @@ Look through everything in this project: its chats, files and instructions. Igno
 
 Start with "PROJECT RECAP:" and the project name. Then list, by month, what I used AI for here in 2026: the main topics, the roles AI played for me (for example editor, coach or researcher), requests I made again and again, anything surprising or funny, my wins and anything that went sideways. Use my own words where you can. Keep it compact, because I'll paste it into another chat.</textarea><button type="button" class="copy" data-target="rc">Copy recap prompt</button></div></details>
 <details><summary>It can't find much of my year</summary><p>Give it the names of things you worked on, or paste links to chats, and ask it to search again.</p></details>
-<details><summary>I use more than one AI tool</summary><p>Run Prompt 1 in each. Paste one map into the other chat with "Add this to my map."</p></details>
+<details><summary>I use more than one AI tool</summary><p>Run Prompt 1 in each tool. Paste the maps into the chat where you'll make your card, then paste Prompt 2 there.</p></details>
+<details><summary>My card doesn't show up</summary><p>Ask your AI "Give me the card as an HTML file to download." Open it in your browser and click Save as PNG. If that doesn't work, take a screenshot.</p></details>
 <details><summary>Text doesn't fit on the card</summary><p>Ask your AI to "shorten the card text to fit."</p></details>
 <details><summary>Other questions or feedback</summary><p><a href="https://www.linkedin.com/in/parisa-zare/" target="_blank" rel="noopener">Message me on LinkedIn</a>. I read everything.</p></details>
 
@@ -377,7 +383,7 @@ Start with "PROJECT RECAP:" and the project name. Then list, by month, what I us
 </div>
 </div>
 <script>
-document.querySelectorAll('.copy').forEach(function(btn){var label=btn.textContent;btn.addEventListener('click',function(){
+document.querySelectorAll('.copy[data-target]').forEach(function(btn){var label=btn.textContent;btn.addEventListener('click',function(){
 var ta=document.getElementById(btn.dataset.target),txt=ta.value;
 function done(){btn.textContent='Copied. Now paste it in your AI chat';btn.classList.add('done');setTimeout(function(){btn.textContent=label;btn.classList.remove('done');},2500);}
 function fb(){ta.style.height='200px';ta.focus();ta.setSelectionRange(0,ta.value.length);var ok=false;try{ok=document.execCommand('copy');}catch(e){}if(ok)done();else btn.textContent='Select all the text above and copy it';}
